@@ -1,0 +1,299 @@
+2025-10-25 16:17:31,315 - INFO - Calculator initialized - logging started
+2025-10-25 16:17:32,696 - INFO - Button clicked: '3' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:17:32,697 - INFO - Display updated to: '3'
+2025-10-25 16:17:32,697 - INFO - After processing '3' | New display: '3' | Input_value: True | Result: False
+2025-10-25 16:17:33,357 - INFO - Button clicked: '+' | Current display: '3' | Operator: '' | Total: 0
+2025-10-25 16:17:33,358 - INFO - After processing '+' | New display: '3' | Input_value: False | Result: False
+2025-10-25 16:17:33,953 - INFO - Button clicked: '3' | Current display: '3' | Operator: '+' | Total: 3.0
+2025-10-25 16:17:33,953 - INFO - Display updated to: '33'
+2025-10-25 16:17:33,953 - INFO - After processing '3' | New display: '33' | Input_value: True | Result: False
+2025-10-25 16:17:35,346 - INFO - Button clicked: '=' | Current display: '33' | Operator: '+' | Total: 3.0
+2025-10-25 16:17:35,346 - INFO - Display updated to: '36'
+2025-10-25 16:17:35,346 - INFO - After processing '=' | New display: '36' | Input_value: False | Result: True
+2025-10-25 16:19:05,851 - INFO - Calculator initialized - logging started
+2025-10-25 16:19:08,816 - INFO - Button clicked: '3' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:19:08,816 - INFO - Display updated to: '3'
+2025-10-25 16:19:08,816 - INFO - After processing '3' | New display: '3' | Input_value: True | Result: False
+2025-10-25 16:19:09,212 - INFO - Button clicked: '+' | Current display: '3' | Operator: '' | Total: 0
+2025-10-25 16:19:09,213 - INFO - After processing '+' | New display: '3' | Input_value: False | Result: False
+2025-10-25 16:19:10,287 - INFO - Button clicked: '3' | Current display: '3' | Operator: '+' | Total: 3.0
+2025-10-25 16:19:10,288 - INFO - Display updated to: '33'
+2025-10-25 16:19:10,288 - INFO - After processing '3' | New display: '33' | Input_value: True | Result: False
+2025-10-25 16:19:11,266 - INFO - Button clicked: '=' | Current display: '33' | Operator: '+' | Total: 3.0
+2025-10-25 16:19:11,266 - INFO - Display updated to: '36'
+2025-10-25 16:19:11,267 - INFO - After processing '=' | New display: '36' | Input_value: False | Result: True
+2025-10-25 16:20:26,550 - INFO - Calculator initialized - logging started
+2025-10-25 16:20:28,629 - INFO - Button clicked: '3' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:20:28,630 - INFO - Display updated to: '3'
+2025-10-25 16:20:28,630 - INFO - After processing '3' | New display: '3' | Input_value: True | Result: False
+2025-10-25 16:20:29,024 - INFO - Button clicked: '+' | Current display: '3' | Operator: '' | Total: 0
+2025-10-25 16:20:29,025 - INFO - After processing '+' | New display: '3' | Input_value: False | Result: False
+2025-10-25 16:20:29,553 - INFO - Button clicked: '3' | Current display: '3' | Operator: '+' | Total: 3.0
+2025-10-25 16:20:29,553 - INFO - Display updated to: '3'
+2025-10-25 16:20:29,553 - INFO - After processing '3' | New display: '3' | Input_value: True | Result: False
+2025-10-25 16:20:30,964 - INFO - Button clicked: '=' | Current display: '3' | Operator: '+' | Total: 3.0
+2025-10-25 16:20:30,965 - INFO - Display updated to: '6'
+2025-10-25 16:20:30,965 - INFO - After processing '=' | New display: '6' | Input_value: False | Result: True
+2025-10-25 16:20:33,006 - INFO - Button clicked: 'C' | Current display: '6' | Operator: '' | Total: 6.0
+2025-10-25 16:20:33,007 - INFO - Display updated to: '0'
+2025-10-25 16:20:33,007 - INFO - After processing 'C' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:20:33,541 - INFO - Button clicked: '9' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:20:33,541 - INFO - Display updated to: '9'
+2025-10-25 16:20:33,542 - INFO - After processing '9' | New display: '9' | Input_value: True | Result: False
+2025-10-25 16:20:33,902 - INFO - Button clicked: '×' | Current display: '9' | Operator: '' | Total: 0
+2025-10-25 16:20:33,902 - INFO - After processing '×' | New display: '9' | Input_value: False | Result: False
+2025-10-25 16:20:34,160 - INFO - Button clicked: '9' | Current display: '9' | Operator: '×' | Total: 9.0
+2025-10-25 16:20:34,160 - INFO - Display updated to: '9'
+2025-10-25 16:20:34,160 - INFO - After processing '9' | New display: '9' | Input_value: True | Result: False
+2025-10-25 16:20:35,049 - INFO - Button clicked: '=' | Current display: '9' | Operator: '×' | Total: 9.0
+2025-10-25 16:20:35,050 - INFO - Display updated to: '81'
+2025-10-25 16:20:35,050 - INFO - After processing '=' | New display: '81' | Input_value: False | Result: True
+2025-10-25 16:20:36,310 - INFO - Button clicked: 'C' | Current display: '81' | Operator: '' | Total: 81.0
+2025-10-25 16:20:36,311 - INFO - Display updated to: '0'
+2025-10-25 16:20:36,311 - INFO - After processing 'C' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:20:37,974 - INFO - Button clicked: '5' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:20:37,974 - INFO - Display updated to: '5'
+2025-10-25 16:20:37,974 - INFO - After processing '5' | New display: '5' | Input_value: True | Result: False
+2025-10-25 16:20:38,803 - INFO - Button clicked: '±' | Current display: '5' | Operator: '' | Total: 0
+2025-10-25 16:20:38,804 - INFO - Display updated to: '-5'
+2025-10-25 16:20:38,804 - INFO - After processing '±' | New display: '-5' | Input_value: True | Result: False
+2025-10-25 16:20:41,926 - INFO - Button clicked: '-' | Current display: '-5' | Operator: '' | Total: 0
+2025-10-25 16:20:41,927 - INFO - After processing '-' | New display: '-5' | Input_value: False | Result: False
+2025-10-25 16:20:42,437 - INFO - Button clicked: '6' | Current display: '-5' | Operator: '-' | Total: -5.0
+2025-10-25 16:20:42,438 - INFO - Display updated to: '6'
+2025-10-25 16:20:42,438 - INFO - After processing '6' | New display: '6' | Input_value: True | Result: False
+2025-10-25 16:20:43,375 - INFO - Button clicked: '=' | Current display: '6' | Operator: '-' | Total: -5.0
+2025-10-25 16:20:43,375 - INFO - Display updated to: '-11'
+2025-10-25 16:20:43,375 - INFO - After processing '=' | New display: '-11' | Input_value: False | Result: True
+2025-10-25 16:20:49,152 - INFO - Button clicked: 'C' | Current display: '-11' | Operator: '' | Total: -11.0
+2025-10-25 16:20:49,153 - INFO - Display updated to: '0'
+2025-10-25 16:20:49,153 - INFO - After processing 'C' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:20:52,533 - INFO - Button clicked: '9' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:20:52,534 - INFO - Display updated to: '9'
+2025-10-25 16:20:52,534 - INFO - After processing '9' | New display: '9' | Input_value: True | Result: False
+2025-10-25 16:20:53,219 - INFO - Button clicked: '+' | Current display: '9' | Operator: '' | Total: 0
+2025-10-25 16:20:53,219 - INFO - After processing '+' | New display: '9' | Input_value: False | Result: False
+2025-10-25 16:20:53,723 - INFO - Button clicked: '9' | Current display: '9' | Operator: '+' | Total: 9.0
+2025-10-25 16:20:53,724 - INFO - Display updated to: '9'
+2025-10-25 16:20:53,724 - INFO - After processing '9' | New display: '9' | Input_value: True | Result: False
+2025-10-25 16:20:54,528 - INFO - Button clicked: '=' | Current display: '9' | Operator: '+' | Total: 9.0
+2025-10-25 16:20:54,529 - INFO - Display updated to: '18'
+2025-10-25 16:20:54,529 - INFO - After processing '=' | New display: '18' | Input_value: False | Result: True
+2025-10-25 16:20:57,032 - INFO - Button clicked: 'C' | Current display: '18' | Operator: '' | Total: 18.0
+2025-10-25 16:20:57,032 - INFO - Display updated to: '0'
+2025-10-25 16:20:57,033 - INFO - After processing 'C' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:20:58,300 - INFO - Button clicked: '9' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:20:58,300 - INFO - Display updated to: '9'
+2025-10-25 16:20:58,300 - INFO - After processing '9' | New display: '9' | Input_value: True | Result: False
+2025-10-25 16:20:58,666 - INFO - Button clicked: '÷' | Current display: '9' | Operator: '' | Total: 0
+2025-10-25 16:20:58,667 - INFO - After processing '÷' | New display: '9' | Input_value: False | Result: False
+2025-10-25 16:20:59,472 - INFO - Button clicked: '0' | Current display: '9' | Operator: '÷' | Total: 9.0
+2025-10-25 16:20:59,472 - INFO - Display updated to: '0'
+2025-10-25 16:20:59,472 - INFO - After processing '0' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:21:00,606 - INFO - Button clicked: '=' | Current display: '0' | Operator: '÷' | Total: 9.0
+2025-10-25 16:21:00,607 - INFO - After processing '=' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:21:02,217 - INFO - Button clicked: 'C' | Current display: '0' | Operator: '÷' | Total: 9.0
+2025-10-25 16:21:02,217 - INFO - Display updated to: '0'
+2025-10-25 16:21:02,217 - INFO - After processing 'C' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:21:04,270 - INFO - Button clicked: '0' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:21:04,271 - INFO - Display updated to: '0'
+2025-10-25 16:21:04,271 - INFO - After processing '0' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:21:05,033 - INFO - Button clicked: '÷' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:21:05,034 - INFO - After processing '÷' | New display: '0' | Input_value: False | Result: False
+2025-10-25 16:21:05,430 - INFO - Button clicked: '9' | Current display: '0' | Operator: '÷' | Total: 0.0
+2025-10-25 16:21:05,431 - INFO - Display updated to: '9'
+2025-10-25 16:21:05,431 - INFO - After processing '9' | New display: '9' | Input_value: True | Result: False
+2025-10-25 16:21:06,025 - INFO - Button clicked: '=' | Current display: '9' | Operator: '÷' | Total: 0.0
+2025-10-25 16:21:06,025 - INFO - Display updated to: '0'
+2025-10-25 16:21:06,025 - INFO - After processing '=' | New display: '0' | Input_value: False | Result: True
+2025-10-25 16:21:09,093 - INFO - Button clicked: 'C' | Current display: '0' | Operator: '' | Total: 0.0
+2025-10-25 16:21:09,093 - INFO - Display updated to: '0'
+2025-10-25 16:21:09,094 - INFO - After processing 'C' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:21:50,042 - INFO - Calculator initialized - logging started
+2025-10-25 16:21:51,239 - INFO - Button clicked: '3' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:21:51,240 - INFO - Display updated to: '3'
+2025-10-25 16:21:51,240 - INFO - After processing '3' | New display: '3' | Input_value: True | Result: False
+2025-10-25 16:21:52,097 - INFO - Button clicked: '÷' | Current display: '3' | Operator: '' | Total: 0
+2025-10-25 16:21:52,098 - INFO - After processing '÷' | New display: '3' | Input_value: False | Result: False
+2025-10-25 16:21:52,932 - INFO - Button clicked: '0' | Current display: '3' | Operator: '÷' | Total: 3.0
+2025-10-25 16:21:52,932 - INFO - Display updated to: '0'
+2025-10-25 16:21:52,933 - INFO - After processing '0' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:21:53,502 - INFO - Button clicked: '=' | Current display: '0' | Operator: '÷' | Total: 3.0
+2025-10-25 16:21:53,503 - WARNING - Division by zero attempted
+2025-10-25 16:21:53,503 - INFO - After processing '=' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:21:57,911 - INFO - Button clicked: 'C' | Current display: '0' | Operator: '÷' | Total: 3.0
+2025-10-25 16:21:57,912 - INFO - Display updated to: '0'
+2025-10-25 16:21:57,912 - INFO - Calculator cleared
+2025-10-25 16:21:57,912 - INFO - After processing 'C' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:21:59,022 - INFO - Button clicked: '6' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:21:59,022 - INFO - Display updated to: '6'
+2025-10-25 16:21:59,023 - INFO - After processing '6' | New display: '6' | Input_value: True | Result: False
+2025-10-25 16:21:59,347 - INFO - Button clicked: '-' | Current display: '6' | Operator: '' | Total: 0
+2025-10-25 16:21:59,347 - INFO - After processing '-' | New display: '6' | Input_value: False | Result: False
+2025-10-25 16:21:59,653 - INFO - Button clicked: '6' | Current display: '6' | Operator: '-' | Total: 6.0
+2025-10-25 16:21:59,653 - INFO - Display updated to: '6'
+2025-10-25 16:21:59,653 - INFO - After processing '6' | New display: '6' | Input_value: True | Result: False
+2025-10-25 16:22:00,277 - INFO - Button clicked: '=' | Current display: '6' | Operator: '-' | Total: 6.0
+2025-10-25 16:22:00,278 - INFO - Display updated to: '0'
+2025-10-25 16:22:00,278 - INFO - After processing '=' | New display: '0' | Input_value: False | Result: True
+2025-10-25 16:22:11,911 - INFO - Button clicked: 'C' | Current display: '0' | Operator: '' | Total: 0.0
+2025-10-25 16:22:11,912 - INFO - Display updated to: '0'
+2025-10-25 16:22:11,912 - INFO - Calculator cleared
+2025-10-25 16:22:11,912 - INFO - After processing 'C' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:22:12,169 - INFO - Button clicked: 'C' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:22:12,170 - INFO - Display updated to: '0'
+2025-10-25 16:22:12,170 - INFO - Calculator cleared
+2025-10-25 16:22:12,170 - INFO - After processing 'C' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:22:13,298 - INFO - Button clicked: '2' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:22:13,299 - INFO - Display updated to: '2'
+2025-10-25 16:22:13,299 - INFO - After processing '2' | New display: '2' | Input_value: True | Result: False
+2025-10-25 16:22:13,683 - INFO - Button clicked: '.' | Current display: '2' | Operator: '' | Total: 0
+2025-10-25 16:22:13,683 - INFO - Display updated to: '2.'
+2025-10-25 16:22:13,684 - INFO - After processing '.' | New display: '2.' | Input_value: True | Result: False
+2025-10-25 16:22:14,133 - INFO - Button clicked: '5' | Current display: '2.' | Operator: '' | Total: 0
+2025-10-25 16:22:14,134 - INFO - Display updated to: '2.5'
+2025-10-25 16:22:14,134 - INFO - After processing '5' | New display: '2.5' | Input_value: True | Result: False
+2025-10-25 16:22:15,455 - INFO - Button clicked: '+' | Current display: '2.5' | Operator: '' | Total: 0
+2025-10-25 16:22:15,456 - INFO - After processing '+' | New display: '2.5' | Input_value: False | Result: False
+2025-10-25 16:22:16,998 - INFO - Button clicked: '1' | Current display: '2.5' | Operator: '+' | Total: 2.5
+2025-10-25 16:22:16,999 - INFO - Display updated to: '1'
+2025-10-25 16:22:16,999 - INFO - After processing '1' | New display: '1' | Input_value: True | Result: False
+2025-10-25 16:22:17,707 - INFO - Button clicked: '.' | Current display: '1' | Operator: '+' | Total: 2.5
+2025-10-25 16:22:17,707 - INFO - Display updated to: '1.'
+2025-10-25 16:22:17,708 - INFO - After processing '.' | New display: '1.' | Input_value: True | Result: False
+2025-10-25 16:22:18,013 - INFO - Button clicked: '2' | Current display: '1.' | Operator: '+' | Total: 2.5
+2025-10-25 16:22:18,013 - INFO - Display updated to: '1.2'
+2025-10-25 16:22:18,014 - INFO - After processing '2' | New display: '1.2' | Input_value: True | Result: False
+2025-10-25 16:22:18,608 - INFO - Button clicked: '=' | Current display: '1.2' | Operator: '+' | Total: 2.5
+2025-10-25 16:22:18,609 - INFO - Display updated to: '3.7'
+2025-10-25 16:22:18,609 - INFO - After processing '=' | New display: '3.7' | Input_value: False | Result: True
+2025-10-25 16:22:21,107 - INFO - Button clicked: 'C' | Current display: '3.7' | Operator: '' | Total: 3.7
+2025-10-25 16:22:21,108 - INFO - Display updated to: '0'
+2025-10-25 16:22:21,108 - INFO - Calculator cleared
+2025-10-25 16:22:21,108 - INFO - After processing 'C' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:22:22,189 - INFO - Button clicked: '9' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:22:22,189 - INFO - Display updated to: '9'
+2025-10-25 16:22:22,189 - INFO - After processing '9' | New display: '9' | Input_value: True | Result: False
+2025-10-25 16:22:22,494 - INFO - Button clicked: '%' | Current display: '9' | Operator: '' | Total: 0
+2025-10-25 16:22:22,495 - INFO - Display updated to: '0.09'
+2025-10-25 16:22:22,495 - INFO - After processing '%' | New display: '0.09' | Input_value: True | Result: False
+2025-10-25 16:22:24,146 - INFO - Button clicked: 'C' | Current display: '0.09' | Operator: '' | Total: 0
+2025-10-25 16:22:24,147 - INFO - Display updated to: '0'
+2025-10-25 16:22:24,147 - INFO - Calculator cleared
+2025-10-25 16:22:24,147 - INFO - After processing 'C' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:22:25,347 - INFO - Button clicked: '9' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:22:25,348 - INFO - Display updated to: '9'
+2025-10-25 16:22:25,348 - INFO - After processing '9' | New display: '9' | Input_value: True | Result: False
+2025-10-25 16:22:25,599 - INFO - Button clicked: '9' | Current display: '9' | Operator: '' | Total: 0
+2025-10-25 16:22:25,600 - INFO - Display updated to: '99'
+2025-10-25 16:22:25,600 - INFO - After processing '9' | New display: '99' | Input_value: True | Result: False
+2025-10-25 16:22:26,548 - INFO - Button clicked: '%' | Current display: '99' | Operator: '' | Total: 0
+2025-10-25 16:22:26,548 - INFO - Display updated to: '0.99'
+2025-10-25 16:22:26,549 - INFO - After processing '%' | New display: '0.99' | Input_value: True | Result: False
+2025-10-25 16:22:28,452 - INFO - Button clicked: 'C' | Current display: '0.99' | Operator: '' | Total: 0
+2025-10-25 16:22:28,452 - INFO - Display updated to: '0'
+2025-10-25 16:22:28,453 - INFO - Calculator cleared
+2025-10-25 16:22:28,453 - INFO - After processing 'C' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:22:57,563 - INFO - Button clicked: '8' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:22:57,564 - INFO - Display updated to: '8'
+2025-10-25 16:22:57,564 - INFO - After processing '8' | New display: '8' | Input_value: True | Result: False
+2025-10-25 16:22:58,165 - INFO - Button clicked: '0' | Current display: '8' | Operator: '' | Total: 0
+2025-10-25 16:22:58,165 - INFO - Display updated to: '80'
+2025-10-25 16:22:58,165 - INFO - After processing '0' | New display: '80' | Input_value: True | Result: False
+2025-10-25 16:22:59,029 - INFO - Button clicked: '8' | Current display: '80' | Operator: '' | Total: 0
+2025-10-25 16:22:59,029 - INFO - Display updated to: '808'
+2025-10-25 16:22:59,030 - INFO - After processing '8' | New display: '808' | Input_value: True | Result: False
+2025-10-25 16:22:59,191 - INFO - Button clicked: '8' | Current display: '808' | Operator: '' | Total: 0
+2025-10-25 16:22:59,192 - INFO - Display updated to: '8088'
+2025-10-25 16:22:59,192 - INFO - After processing '8' | New display: '8088' | Input_value: True | Result: False
+2025-10-25 16:22:59,552 - INFO - Button clicked: '5' | Current display: '8088' | Operator: '' | Total: 0
+2025-10-25 16:22:59,552 - INFO - Display updated to: '80885'
+2025-10-25 16:22:59,553 - INFO - After processing '5' | New display: '80885' | Input_value: True | Result: False
+2025-10-25 16:23:01,125 - INFO - Button clicked: 'C' | Current display: '80885' | Operator: '' | Total: 0
+2025-10-25 16:23:01,125 - INFO - Display updated to: '0'
+2025-10-25 16:23:01,125 - INFO - Calculator cleared
+2025-10-25 16:23:01,126 - INFO - After processing 'C' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:23:02,099 - INFO - Button clicked: '8' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:23:02,099 - INFO - Display updated to: '8'
+2025-10-25 16:23:02,099 - INFO - After processing '8' | New display: '8' | Input_value: True | Result: False
+2025-10-25 16:23:02,734 - INFO - Button clicked: '0' | Current display: '8' | Operator: '' | Total: 0
+2025-10-25 16:23:02,734 - INFO - Display updated to: '80'
+2025-10-25 16:23:02,735 - INFO - After processing '0' | New display: '80' | Input_value: True | Result: False
+2025-10-25 16:23:02,896 - INFO - Button clicked: '0' | Current display: '80' | Operator: '' | Total: 0
+2025-10-25 16:23:02,897 - INFO - Display updated to: '800'
+2025-10-25 16:23:02,897 - INFO - After processing '0' | New display: '800' | Input_value: True | Result: False
+2025-10-25 16:23:03,629 - INFO - Button clicked: '8' | Current display: '800' | Operator: '' | Total: 0
+2025-10-25 16:23:03,630 - INFO - Display updated to: '8008'
+2025-10-25 16:23:03,630 - INFO - After processing '8' | New display: '8008' | Input_value: True | Result: False
+2025-10-25 16:23:04,020 - INFO - Button clicked: '5' | Current display: '8008' | Operator: '' | Total: 0
+2025-10-25 16:23:04,020 - INFO - Display updated to: '80085'
+2025-10-25 16:23:04,020 - INFO - After processing '5' | New display: '80085' | Input_value: True | Result: False
+2025-10-25 16:23:07,905 - INFO - Button clicked: 'C' | Current display: '80085' | Operator: '' | Total: 0
+2025-10-25 16:23:07,906 - INFO - Display updated to: '0'
+2025-10-25 16:23:07,906 - INFO - Calculator cleared
+2025-10-25 16:23:07,906 - INFO - After processing 'C' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:23:09,120 - INFO - Button clicked: '1' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:23:09,120 - INFO - Display updated to: '1'
+2025-10-25 16:23:09,120 - INFO - After processing '1' | New display: '1' | Input_value: True | Result: False
+2025-10-25 16:23:09,402 - INFO - Button clicked: '4' | Current display: '1' | Operator: '' | Total: 0
+2025-10-25 16:23:09,402 - INFO - Display updated to: '14'
+2025-10-25 16:23:09,402 - INFO - After processing '4' | New display: '14' | Input_value: True | Result: False
+2025-10-25 16:23:09,978 - INFO - Button clicked: '8' | Current display: '14' | Operator: '' | Total: 0
+2025-10-25 16:23:09,978 - INFO - Display updated to: '148'
+2025-10-25 16:23:09,979 - INFO - After processing '8' | New display: '148' | Input_value: True | Result: False
+2025-10-25 16:23:10,158 - INFO - Button clicked: '8' | Current display: '148' | Operator: '' | Total: 0
+2025-10-25 16:23:10,159 - INFO - Display updated to: '1488'
+2025-10-25 16:23:10,159 - INFO - After processing '8' | New display: '1488' | Input_value: True | Result: False
+2025-10-25 16:23:11,486 - INFO - Button clicked: '÷' | Current display: '1488' | Operator: '' | Total: 0
+2025-10-25 16:23:11,486 - INFO - After processing '÷' | New display: '1488' | Input_value: False | Result: False
+2025-10-25 16:23:12,146 - INFO - Button clicked: '9' | Current display: '1488' | Operator: '÷' | Total: 1488.0
+2025-10-25 16:23:12,147 - INFO - Display updated to: '9'
+2025-10-25 16:23:12,147 - INFO - After processing '9' | New display: '9' | Input_value: True | Result: False
+2025-10-25 16:23:13,053 - INFO - Button clicked: '1' | Current display: '9' | Operator: '÷' | Total: 1488.0
+2025-10-25 16:23:13,054 - INFO - Display updated to: '91'
+2025-10-25 16:23:13,054 - INFO - After processing '1' | New display: '91' | Input_value: True | Result: False
+2025-10-25 16:23:13,198 - INFO - Button clicked: '1' | Current display: '91' | Operator: '÷' | Total: 1488.0
+2025-10-25 16:23:13,198 - INFO - Display updated to: '911'
+2025-10-25 16:23:13,198 - INFO - After processing '1' | New display: '911' | Input_value: True | Result: False
+2025-10-25 16:23:14,674 - INFO - Button clicked: '=' | Current display: '911' | Operator: '÷' | Total: 1488.0
+2025-10-25 16:23:14,674 - INFO - Display updated to: '1.6333699231'
+2025-10-25 16:23:14,675 - INFO - After processing '=' | New display: '1.6333699231' | Input_value: False | Result: True
+2025-10-25 16:23:17,521 - INFO - Button clicked: 'C' | Current display: '1.6333699231' | Operator: '' | Total: 1.6333699231613612
+2025-10-25 16:23:17,521 - INFO - Display updated to: '0'
+2025-10-25 16:23:17,521 - INFO - Calculator cleared
+2025-10-25 16:23:17,522 - INFO - After processing 'C' | New display: '0' | Input_value: True | Result: False
+2025-10-25 16:23:18,344 - INFO - Button clicked: '6' | Current display: '0' | Operator: '' | Total: 0
+2025-10-25 16:23:18,345 - INFO - Display updated to: '6'
+2025-10-25 16:23:18,345 - INFO - After processing '6' | New display: '6' | Input_value: True | Result: False
+2025-10-25 16:23:18,956 - INFO - Button clicked: '0' | Current display: '6' | Operator: '' | Total: 0
+2025-10-25 16:23:18,957 - INFO - Display updated to: '60'
+2025-10-25 16:23:18,957 - INFO - After processing '0' | New display: '60' | Input_value: True | Result: False
+2025-10-25 16:23:19,155 - INFO - Button clicked: '0' | Current display: '60' | Operator: '' | Total: 0
+2025-10-25 16:23:19,155 - INFO - Display updated to: '600'
+2025-10-25 16:23:19,155 - INFO - After processing '0' | New display: '600' | Input_value: True | Result: False
+2025-10-25 16:23:19,347 - INFO - Button clicked: '0' | Current display: '600' | Operator: '' | Total: 0
+2025-10-25 16:23:19,348 - INFO - Display updated to: '6000'
+2025-10-25 16:23:19,348 - INFO - After processing '0' | New display: '6000' | Input_value: True | Result: False
+2025-10-25 16:23:19,545 - INFO - Button clicked: '0' | Current display: '6000' | Operator: '' | Total: 0
+2025-10-25 16:23:19,546 - INFO - Display updated to: '60000'
+2025-10-25 16:23:19,546 - INFO - After processing '0' | New display: '60000' | Input_value: True | Result: False
+2025-10-25 16:23:20,242 - INFO - Button clicked: '0' | Current display: '60000' | Operator: '' | Total: 0
+2025-10-25 16:23:20,242 - INFO - Display updated to: '600000'
+2025-10-25 16:23:20,243 - INFO - After processing '0' | New display: '600000' | Input_value: True | Result: False
+2025-10-25 16:23:21,533 - INFO - Button clicked: '0' | Current display: '600000' | Operator: '' | Total: 0
+2025-10-25 16:23:21,534 - INFO - Display updated to: '6000000'
+2025-10-25 16:23:21,534 - INFO - After processing '0' | New display: '6000000' | Input_value: True | Result: False
+2025-10-25 16:23:23,659 - INFO - Button clicked: '÷' | Current display: '6000000' | Operator: '' | Total: 0
+2025-10-25 16:23:23,660 - INFO - After processing '÷' | New display: '6000000' | Input_value: False | Result: False
+2025-10-25 16:23:24,692 - INFO - Button clicked: '4' | Current display: '6000000' | Operator: '÷' | Total: 6000000.0
+2025-10-25 16:23:24,692 - INFO - Display updated to: '4'
+2025-10-25 16:23:24,693 - INFO - After processing '4' | New display: '4' | Input_value: True | Result: False
+2025-10-25 16:23:25,064 - INFO - Button clicked: '2' | Current display: '4' | Operator: '÷' | Total: 6000000.0
+2025-10-25 16:23:25,065 - INFO - Display updated to: '42'
+2025-10-25 16:23:25,065 - INFO - After processing '2' | New display: '42' | Input_value: True | Result: False
+2025-10-25 16:23:25,413 - INFO - Button clicked: '0' | Current display: '42' | Operator: '÷' | Total: 6000000.0
+2025-10-25 16:23:25,414 - INFO - Display updated to: '420'
+2025-10-25 16:23:25,414 - INFO - After processing '0' | New display: '420' | Input_value: True | Result: False
+2025-10-25 16:23:25,816 - INFO - Button clicked: '=' | Current display: '420' | Operator: '÷' | Total: 6000000.0
+2025-10-25 16:23:25,816 - INFO - Display updated to: '14285.714285'
+2025-10-25 16:23:25,816 - INFO - After processing '=' | New display: '14285.714285' | Input_value: False | Result: True
